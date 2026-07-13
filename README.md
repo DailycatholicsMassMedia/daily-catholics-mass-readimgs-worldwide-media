@@ -1,4 +1,4 @@
-# daily-catholics-mass-readimgs-worldwide-media
+# daily-catholics-mass-readings-worldwide-media
 Daily Catholics Mass Readings Worldwide Media. Vision: God's Word reaching every believer in their own tongue. Mission: Publishing daily Mass readings in Latin and 28+ languages for parishes and the Catholic diaspora worldwide. Motto: Dominé fac me instrumentum pacis tuae. "Lord, make me an instrument of your peace."
 /**
  * DAILY CATHOLICS MASS READINGS WORLDWIDE MEDIA — BACKEND
